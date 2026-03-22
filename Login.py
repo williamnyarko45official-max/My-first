@@ -43,9 +43,6 @@ while True:
     name=input('Enter your name:')
     email=input('Enter your mail:')
     password=input('Create your password:')
-    names.append(name)
-    emails.append(email)
-    passwords.append(password)
     def login(name,email,password):
         if correct_email(email) and correct_name(name) and correct_password(password):
             names.append(name)
